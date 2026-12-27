@@ -1,0 +1,37 @@
+{
+  "+traits": [
+    "feature:singleplayer",
+    "feature:multiplayer",
+    "feature:resource_packs"
+  ],
+  "arguments": [],
+  "assetIndex": {
+    "id": "0.13.0",
+    "totalSize": 2649037
+  },
+  "compatibleRuntime": {
+    "arch": "x86_64",
+    "name": "mre-run",
+    "os": "windows"
+  },
+  "formatVersion": 1,
+  "libraries": [],
+  "mainClass": "mre_main",
+  "mainJar": {
+    "downloads": {
+      "artifact": {
+        "path": "versions/0.13.0/0.13.0.mcr",
+        "sha1": "a7da99230c5b2ed2d21ec828f082f9280c68b1ec",
+        "size": 8716635,
+        "url": ""
+      }
+    },
+    "name": "ru.realstudio:minecraft-rust:0.13.0:client"
+  },
+  "name": "Minecraft Rust Edition",
+  "order": -2,
+  "releaseTime": "2026-12-26T17:35:55+00:00",
+  "type": "release",
+  "uid": "ru.realstudio.mre",
+  "version": "0.13.0"
+}
